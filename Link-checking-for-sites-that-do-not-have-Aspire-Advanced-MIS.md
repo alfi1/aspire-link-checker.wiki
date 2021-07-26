@@ -5,4 +5,4 @@ Move aspire_link_checker.py to the directory from which you intend to run it (an
 The only line of the file that should need editing is the one that defines the source file downloaded from Aspire:
   original_filename = 'all_list_items_2021_03_11.csv'
 
-## Run!
+Run the script.
