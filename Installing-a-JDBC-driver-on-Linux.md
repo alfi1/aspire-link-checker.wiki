@@ -26,6 +26,7 @@ Then, download the JDBC Redshift driver. I used the instructions and download li
 The file you need is **redshift-jdbc42-2.0.0.4.jar**
 
 Move the driver to a place of your choice, and tell Linux where to find it:
+
 `mv /mnt/c/temp/redshift-jdbc42-2.0.0.4.jar .`
 
 `export CLASSPATH=/home/alfi1/redshift-jdbc42-2.0.0.4.jar`
