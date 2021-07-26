@@ -36,9 +36,11 @@ Move the driver to a place of your choice, and tell Linux where to find it:
 `export JAVA_HOME=/usr/java/jre1.8.0_291`
 
 Download the Python module you will need to connect to Advanced MIS using the JDBC driver:
+
 `pip install jaydebeapi`
 
-In order for the script to run with each new session, two environment variables need adding to Linux
+In order for the script to run with each new session, two environment variables need adding to Linux:
+
 `sudo vi .profile`
 
 Add two lines to the bottom:
