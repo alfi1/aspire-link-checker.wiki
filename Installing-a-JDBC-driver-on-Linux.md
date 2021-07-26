@@ -8,6 +8,8 @@ First, you need to download the 64 bit Java runtime from:
 To install the Java runtime, following the Linux installation instructions at:
 [https://java.com/en/download/help/linux_x64_install.html](https://java.com/en/download/help/linux_x64_install.html)
 
+[_In the code below /home/alfi1 is my home directory_]
+
 `mv /mnt/c/temp/jre-8u291-linux-x64.tar.gz .`
 
 `cd /usr`
