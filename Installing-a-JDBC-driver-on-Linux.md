@@ -1,4 +1,4 @@
-This is needed in order to run Linux version of the Aspire Link checker
+This is needed in order to run the Linux version of the Aspire Link checker
 
 First, you need to download the 64 bit Java runtime from:
 [https://java.com/en/download/linux_manual.jsp](https://java.com/en/download/linux_manual.jsp)
