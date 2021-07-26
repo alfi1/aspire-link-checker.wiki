@@ -8,10 +8,15 @@ To install the Java runtime, following the Linux installation instructions at:
 [https://java.com/en/download/help/linux_x64_install.html](https://java.com/en/download/help/linux_x64_install.html)
 
 `mv /mnt/c/temp/jre-8u291-linux-x64.tar.gz .`
+
 `cd /usr`
+
 `sudo mkdir java`
+
 `sudo mv /home/alfi1/jre*gz .`
+
 `sudo tar zxvf jre-8u291-linux-x64.tar.gz`
+
 `sudo rm *gz`
 
 Then, download the JDBC Redshift driver. I used the instructions and download link at:
